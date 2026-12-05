@@ -2,10 +2,10 @@
   "season": "2026/27",
   "leagueId": 367147,
   "leagueName": "The English Game",
-  "dataUpdatedAt": "2026-12-04T15:42:31.217Z",
-  "liveGameweek": null,
-  "nextGameweek": 14,
-  "nextDeadline": "2026-12-05T11:00:00Z",
+  "dataUpdatedAt": "2026-12-05T12:45:22.949Z",
+  "liveGameweek": 14,
+  "nextGameweek": 15,
+  "nextDeadline": "2026-12-12T13:30:00Z",
   "periods": [
     {
       "id": "aug-sep",
@@ -94,10 +94,72 @@
         "10": 59,
         "11": 36,
         "12": 41,
-        "13": 56
+        "13": 56,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 60,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 183,
+          "multiplier": 1
+        },
+        {
+          "element": 400,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 138,
+          "multiplier": 1
+        },
+        {
+          "element": 57,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        },
+        {
+          "element": 346,
+          "multiplier": 0
+        },
+        {
+          "element": 259,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -117,10 +179,72 @@
         "10": 60,
         "11": 27,
         "12": 45,
-        "13": 69
+        "13": 69,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 391,
+          "multiplier": 1
+        },
+        {
+          "element": 449,
+          "multiplier": 1
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 53,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 2
+        },
+        {
+          "element": 170,
+          "multiplier": 1
+        },
+        {
+          "element": 496,
+          "multiplier": 0
+        },
+        {
+          "element": 124,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        },
+        {
+          "element": 8,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -140,10 +264,72 @@
         "10": 94,
         "11": 42,
         "12": 40,
-        "13": 53
+        "13": 53,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 109,
+          "multiplier": 1
+        },
+        {
+          "element": 4,
+          "multiplier": 1
+        },
+        {
+          "element": 566,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 154,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 2
+        },
+        {
+          "element": 249,
+          "multiplier": 1
+        },
+        {
+          "element": 496,
+          "multiplier": 0
+        },
+        {
+          "element": 15,
+          "multiplier": 0
+        },
+        {
+          "element": 8,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -163,10 +349,72 @@
         "10": 60,
         "11": 30,
         "12": 45,
-        "13": 46
+        "13": 46,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 112,
+          "multiplier": 1
+        },
+        {
+          "element": 154,
+          "multiplier": 1
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 301,
+          "multiplier": 0
+        },
+        {
+          "element": 579,
+          "multiplier": 0
+        },
+        {
+          "element": 268,
+          "multiplier": 0
+        },
+        {
+          "element": 304,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -186,10 +434,72 @@
         "10": 50,
         "11": 47,
         "12": 55,
-        "13": 40
+        "13": 40,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 82,
+          "multiplier": 1
+        },
+        {
+          "element": 88,
+          "multiplier": 1
+        },
+        {
+          "element": 566,
+          "multiplier": 2
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 504,
+          "multiplier": 1
+        },
+        {
+          "element": 627,
+          "multiplier": 1
+        },
+        {
+          "element": 368,
+          "multiplier": 1
+        },
+        {
+          "element": 399,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 379,
+          "multiplier": 1
+        },
+        {
+          "element": 301,
+          "multiplier": 0
+        },
+        {
+          "element": 609,
+          "multiplier": 0
+        },
+        {
+          "element": 653,
+          "multiplier": 0
+        },
+        {
+          "element": 626,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -209,10 +519,72 @@
         "10": 59,
         "11": 35,
         "12": 33,
-        "13": 61
+        "13": 61,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 385,
+          "multiplier": 1
+        },
+        {
+          "element": 61,
+          "multiplier": 1
+        },
+        {
+          "element": 330,
+          "multiplier": 1
+        },
+        {
+          "element": 566,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 426,
+          "multiplier": 2
+        },
+        {
+          "element": 480,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 623,
+          "multiplier": 0
+        },
+        {
+          "element": 449,
+          "multiplier": 0
+        },
+        {
+          "element": 113,
+          "multiplier": 0
+        },
+        {
+          "element": 212,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -232,10 +604,72 @@
         "10": 61,
         "11": 32,
         "12": 45,
-        "13": 67
+        "13": 67,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 496,
+          "multiplier": 1
+        },
+        {
+          "element": 4,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 2
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 53,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 379,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 250,
+          "multiplier": 0
+        },
+        {
+          "element": 40,
+          "multiplier": 0
+        },
+        {
+          "element": 391,
+          "multiplier": 0
+        },
+        {
+          "element": 173,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -255,10 +689,72 @@
         "10": 61,
         "11": 34,
         "12": 54,
-        "13": 43
+        "13": 43,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 250,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 449,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 627,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 496,
+          "multiplier": 0
+        },
+        {
+          "element": 15,
+          "multiplier": 0
+        },
+        {
+          "element": 390,
+          "multiplier": 0
+        },
+        {
+          "element": 31,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -278,10 +774,72 @@
         "10": 63,
         "11": 37,
         "12": 62,
-        "13": 57
+        "13": 57,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 334,
+          "multiplier": 1
+        },
+        {
+          "element": 362,
+          "multiplier": 1
+        },
+        {
+          "element": 60,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 480,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 2
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 623,
+          "multiplier": 0
+        },
+        {
+          "element": 183,
+          "multiplier": 0
+        },
+        {
+          "element": 173,
+          "multiplier": 0
+        },
+        {
+          "element": 504,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -301,10 +859,72 @@
         "10": 65,
         "11": 37,
         "12": 55,
-        "13": 36
+        "13": 36,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 385,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 504,
+          "multiplier": 1
+        },
+        {
+          "element": 112,
+          "multiplier": 1
+        },
+        {
+          "element": 426,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 480,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 109,
+          "multiplier": 0
+        },
+        {
+          "element": 127,
+          "multiplier": 0
+        },
+        {
+          "element": 31,
+          "multiplier": 0
+        },
+        {
+          "element": 305,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -324,10 +944,72 @@
         "10": 52,
         "11": 37,
         "12": 46,
-        "13": 33
+        "13": 33,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 250,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 31,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 400,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 2
+        },
+        {
+          "element": 58,
+          "multiplier": 0
+        },
+        {
+          "element": 305,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        },
+        {
+          "element": 94,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -347,10 +1029,72 @@
         "10": 89,
         "11": 36,
         "12": 55,
-        "13": 54
+        "13": 54,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 109,
+          "multiplier": 1
+        },
+        {
+          "element": 4,
+          "multiplier": 1
+        },
+        {
+          "element": 334,
+          "multiplier": 1
+        },
+        {
+          "element": 566,
+          "multiplier": 1
+        },
+        {
+          "element": 53,
+          "multiplier": 1
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 2
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 496,
+          "multiplier": 0
+        },
+        {
+          "element": 124,
+          "multiplier": 0
+        },
+        {
+          "element": 8,
+          "multiplier": 0
+        },
+        {
+          "element": 362,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -370,10 +1114,72 @@
         "10": 69,
         "11": 39,
         "12": 53,
-        "13": 56
+        "13": 56,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 60,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 334,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 427,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 572,
+          "multiplier": 0
+        },
+        {
+          "element": 40,
+          "multiplier": 0
+        },
+        {
+          "element": 8,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -393,10 +1199,72 @@
         "10": 72,
         "11": 27,
         "12": 40,
-        "13": 65
+        "13": 65,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 31,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 2
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 497,
+          "multiplier": 0
+        },
+        {
+          "element": 173,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        },
+        {
+          "element": 94,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -416,10 +1284,72 @@
         "10": 54,
         "11": 31,
         "12": 38,
-        "13": 71
+        "13": 71,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 109,
+          "multiplier": 1
+        },
+        {
+          "element": 362,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 449,
+          "multiplier": 1
+        },
+        {
+          "element": 154,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 250,
+          "multiplier": 0
+        },
+        {
+          "element": 124,
+          "multiplier": 0
+        },
+        {
+          "element": 31,
+          "multiplier": 0
+        },
+        {
+          "element": 256,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -439,10 +1369,72 @@
         "10": 53,
         "11": 27,
         "12": 42,
-        "13": 51
+        "13": 51,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 356,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 449,
+          "multiplier": 1
+        },
+        {
+          "element": 427,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 268,
+          "multiplier": 1
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 572,
+          "multiplier": 0
+        },
+        {
+          "element": 286,
+          "multiplier": 0
+        },
+        {
+          "element": 173,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -462,10 +1454,72 @@
         "10": 56,
         "11": 25,
         "12": 48,
-        "13": 59
+        "13": 59,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 109,
+          "multiplier": 1
+        },
+        {
+          "element": 391,
+          "multiplier": 1
+        },
+        {
+          "element": 4,
+          "multiplier": 1
+        },
+        {
+          "element": 60,
+          "multiplier": 1
+        },
+        {
+          "element": 78,
+          "multiplier": 1
+        },
+        {
+          "element": 156,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 385,
+          "multiplier": 1
+        },
+        {
+          "element": 183,
+          "multiplier": 1
+        },
+        {
+          "element": 254,
+          "multiplier": 1
+        },
+        {
+          "element": 173,
+          "multiplier": 1
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -485,10 +1539,72 @@
         "10": 64,
         "11": 31,
         "12": 60,
-        "13": 35
+        "13": 35,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 385,
+          "multiplier": 1
+        },
+        {
+          "element": 4,
+          "multiplier": 1
+        },
+        {
+          "element": 60,
+          "multiplier": 1
+        },
+        {
+          "element": 504,
+          "multiplier": 1
+        },
+        {
+          "element": 334,
+          "multiplier": 1
+        },
+        {
+          "element": 426,
+          "multiplier": 2
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 379,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 496,
+          "multiplier": 0
+        },
+        {
+          "element": 40,
+          "multiplier": 0
+        },
+        {
+          "element": 183,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -508,10 +1624,72 @@
         "10": 63,
         "11": 26,
         "12": 39,
-        "13": 45
+        "13": 45,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 109,
+          "multiplier": 1
+        },
+        {
+          "element": 449,
+          "multiplier": 1
+        },
+        {
+          "element": 112,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 127,
+          "multiplier": 1
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 2
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 1,
+          "multiplier": 0
+        },
+        {
+          "element": 8,
+          "multiplier": 0
+        },
+        {
+          "element": 515,
+          "multiplier": 0
+        },
+        {
+          "element": 31,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -531,10 +1709,72 @@
         "10": 62,
         "11": 34,
         "12": 53,
-        "13": 48
+        "13": 48,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 226,
+          "multiplier": 1
+        },
+        {
+          "element": 330,
+          "multiplier": 1
+        },
+        {
+          "element": 334,
+          "multiplier": 1
+        },
+        {
+          "element": 60,
+          "multiplier": 1
+        },
+        {
+          "element": 566,
+          "multiplier": 1
+        },
+        {
+          "element": 426,
+          "multiplier": 2
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 480,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 496,
+          "multiplier": 0
+        },
+        {
+          "element": 166,
+          "multiplier": 0
+        },
+        {
+          "element": 279,
+          "multiplier": 0
+        },
+        {
+          "element": 212,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -554,10 +1794,72 @@
         "10": 79,
         "11": 31,
         "12": 49,
-        "13": 44
+        "13": 44,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 31,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 236,
+          "multiplier": 1
+        },
+        {
+          "element": 154,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 249,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 109,
+          "multiplier": 0
+        },
+        {
+          "element": 124,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        },
+        {
+          "element": 278,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -577,10 +1879,72 @@
         "10": 75,
         "11": 54,
         "12": 56,
-        "13": 62
+        "13": 62,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 109,
+          "multiplier": 1
+        },
+        {
+          "element": 449,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 332,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 2
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 496,
+          "multiplier": 0
+        },
+        {
+          "element": 8,
+          "multiplier": 0
+        },
+        {
+          "element": 40,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -600,10 +1964,72 @@
         "10": 71,
         "11": 38,
         "12": 57,
-        "13": 54
+        "13": 54,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 109,
+          "multiplier": 1
+        },
+        {
+          "element": 112,
+          "multiplier": 1
+        },
+        {
+          "element": 332,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 480,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 2
+        },
+        {
+          "element": 379,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 250,
+          "multiplier": 0
+        },
+        {
+          "element": 31,
+          "multiplier": 0
+        },
+        {
+          "element": 279,
+          "multiplier": 0
+        },
+        {
+          "element": 124,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -623,10 +2049,72 @@
         "10": 88,
         "11": 28,
         "12": 40,
-        "13": 65
+        "13": 65,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 109,
+          "multiplier": 1
+        },
+        {
+          "element": 504,
+          "multiplier": 1
+        },
+        {
+          "element": 31,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 336,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 427,
+          "multiplier": 1
+        },
+        {
+          "element": 15,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 496,
+          "multiplier": 0
+        },
+        {
+          "element": 127,
+          "multiplier": 0
+        },
+        {
+          "element": 362,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -646,10 +2134,72 @@
         "10": 69,
         "11": 37,
         "12": 40,
-        "13": 50
+        "13": 50,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 57,
+          "multiplier": 1
+        },
+        {
+          "element": 356,
+          "multiplier": 1
+        },
+        {
+          "element": 334,
+          "multiplier": 1
+        },
+        {
+          "element": 230,
+          "multiplier": 1
+        },
+        {
+          "element": 480,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 67,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 2
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 109,
+          "multiplier": 0
+        },
+        {
+          "element": 40,
+          "multiplier": 0
+        },
+        {
+          "element": 8,
+          "multiplier": 0
+        },
+        {
+          "element": 175,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -669,11 +2219,73 @@
         "10": 45,
         "11": 29,
         "12": 53,
-        "13": 50
+        "13": 50,
+        "14": -4
       },
       "historyFailed": false,
-      "livePicks": [],
-      "liveHitCost": 0
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 330,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 480,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 170,
+          "multiplier": 1
+        },
+        {
+          "element": 497,
+          "multiplier": 0
+        },
+        {
+          "element": 94,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        },
+        {
+          "element": 303,
+          "multiplier": 0
+        }
+      ],
+      "liveHitCost": 4
     },
     {
       "entry": 6166530,
@@ -692,10 +2304,72 @@
         "10": 61,
         "11": 28,
         "12": 46,
-        "13": 54
+        "13": 54,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 1,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 362,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 453,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 497,
+          "multiplier": 0
+        },
+        {
+          "element": 31,
+          "multiplier": 0
+        },
+        {
+          "element": 138,
+          "multiplier": 0
+        },
+        {
+          "element": 305,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -715,10 +2389,72 @@
         "10": 54,
         "11": 37,
         "12": 62,
-        "13": 50
+        "13": 50,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 496,
+          "multiplier": 1
+        },
+        {
+          "element": 332,
+          "multiplier": 1
+        },
+        {
+          "element": 60,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 154,
+          "multiplier": 1
+        },
+        {
+          "element": 426,
+          "multiplier": 2
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 53,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 1
+        },
+        {
+          "element": 497,
+          "multiplier": 0
+        },
+        {
+          "element": 526,
+          "multiplier": 0
+        },
+        {
+          "element": 362,
+          "multiplier": 0
+        },
+        {
+          "element": 279,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -738,11 +2474,73 @@
         "10": 73,
         "11": 43,
         "12": 50,
-        "13": 48
+        "13": 48,
+        "14": -4
       },
       "historyFailed": false,
-      "livePicks": [],
-      "liveHitCost": 0
+      "livePicks": [
+        {
+          "element": 109,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 334,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 366,
+          "multiplier": 1
+        },
+        {
+          "element": 427,
+          "multiplier": 1
+        },
+        {
+          "element": 426,
+          "multiplier": 2
+        },
+        {
+          "element": 346,
+          "multiplier": 1
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 79,
+          "multiplier": 1
+        },
+        {
+          "element": 496,
+          "multiplier": 0
+        },
+        {
+          "element": 31,
+          "multiplier": 0
+        },
+        {
+          "element": 40,
+          "multiplier": 0
+        },
+        {
+          "element": 112,
+          "multiplier": 0
+        }
+      ],
+      "liveHitCost": 4
     },
     {
       "entry": 7905290,
@@ -761,10 +2559,72 @@
         "10": 36,
         "11": 32,
         "12": 49,
-        "13": 38
+        "13": 38,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 82,
+          "multiplier": 1
+        },
+        {
+          "element": 112,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 388,
+          "multiplier": 1
+        },
+        {
+          "element": 427,
+          "multiplier": 1
+        },
+        {
+          "element": 154,
+          "multiplier": 1
+        },
+        {
+          "element": 557,
+          "multiplier": 1
+        },
+        {
+          "element": 368,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 552,
+          "multiplier": 1
+        },
+        {
+          "element": 165,
+          "multiplier": 1
+        },
+        {
+          "element": 497,
+          "multiplier": 0
+        },
+        {
+          "element": 152,
+          "multiplier": 0
+        },
+        {
+          "element": 212,
+          "multiplier": 0
+        },
+        {
+          "element": 38,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     },
     {
@@ -784,10 +2644,72 @@
         "10": 63,
         "11": 36,
         "12": 55,
-        "13": 49
+        "13": 49,
+        "14": 0
       },
       "historyFailed": false,
-      "livePicks": [],
+      "livePicks": [
+        {
+          "element": 385,
+          "multiplier": 1
+        },
+        {
+          "element": 115,
+          "multiplier": 1
+        },
+        {
+          "element": 566,
+          "multiplier": 1
+        },
+        {
+          "element": 8,
+          "multiplier": 1
+        },
+        {
+          "element": 334,
+          "multiplier": 1
+        },
+        {
+          "element": 124,
+          "multiplier": 1
+        },
+        {
+          "element": 399,
+          "multiplier": 1
+        },
+        {
+          "element": 40,
+          "multiplier": 1
+        },
+        {
+          "element": 68,
+          "multiplier": 1
+        },
+        {
+          "element": 411,
+          "multiplier": 2
+        },
+        {
+          "element": 166,
+          "multiplier": 1
+        },
+        {
+          "element": 623,
+          "multiplier": 0
+        },
+        {
+          "element": 277,
+          "multiplier": 0
+        },
+        {
+          "element": 268,
+          "multiplier": 0
+        },
+        {
+          "element": 138,
+          "multiplier": 0
+        }
+      ],
       "liveHitCost": 0
     }
   ]
