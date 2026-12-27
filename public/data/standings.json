@@ -2,7 +2,7 @@
   "season": "2026/27",
   "leagueId": 367147,
   "leagueName": "The English Game",
-  "dataUpdatedAt": "2026-12-26T13:51:53.531Z",
+  "dataUpdatedAt": "2026-12-27T01:44:05.491Z",
   "liveGameweek": 17,
   "nextGameweek": 18,
   "nextDeadline": "2026-12-29T18:00:00Z",
@@ -98,7 +98,7 @@
         "14": 41,
         "15": 59,
         "16": 73,
-        "17": 0
+        "17": 63
       },
       "historyFailed": false,
       "livePicks": [
@@ -186,7 +186,7 @@
         "14": 32,
         "15": 91,
         "16": 79,
-        "17": 0
+        "17": 52
       },
       "historyFailed": false,
       "livePicks": [
@@ -274,7 +274,7 @@
         "14": 56,
         "15": 55,
         "16": 80,
-        "17": 0
+        "17": 48
       },
       "historyFailed": false,
       "livePicks": [
@@ -362,7 +362,7 @@
         "14": 41,
         "15": 81,
         "16": 82,
-        "17": 0
+        "17": 47
       },
       "historyFailed": false,
       "livePicks": [
@@ -450,7 +450,7 @@
         "14": 46,
         "15": 47,
         "16": 72,
-        "17": 0
+        "17": 56
       },
       "historyFailed": false,
       "livePicks": [
@@ -538,7 +538,7 @@
         "14": 65,
         "15": 68,
         "16": 71,
-        "17": 0
+        "17": 39
       },
       "historyFailed": false,
       "livePicks": [
@@ -626,7 +626,7 @@
         "14": 48,
         "15": 45,
         "16": 65,
-        "17": 0
+        "17": 16
       },
       "historyFailed": false,
       "livePicks": [
@@ -714,7 +714,7 @@
         "14": 43,
         "15": 80,
         "16": 102,
-        "17": 0
+        "17": 50
       },
       "historyFailed": false,
       "livePicks": [
@@ -802,7 +802,7 @@
         "14": 52,
         "15": 67,
         "16": 77,
-        "17": 0
+        "17": 42
       },
       "historyFailed": false,
       "livePicks": [
@@ -890,7 +890,7 @@
         "14": 64,
         "15": 47,
         "16": 85,
-        "17": 0
+        "17": 52
       },
       "historyFailed": false,
       "livePicks": [
@@ -978,7 +978,7 @@
         "14": 55,
         "15": 47,
         "16": 73,
-        "17": 0
+        "17": 50
       },
       "historyFailed": false,
       "livePicks": [
@@ -1066,7 +1066,7 @@
         "14": 65,
         "15": 85,
         "16": 85,
-        "17": 0
+        "17": 57
       },
       "historyFailed": false,
       "livePicks": [
@@ -1154,7 +1154,7 @@
         "14": 38,
         "15": 52,
         "16": 67,
-        "17": 0
+        "17": 55
       },
       "historyFailed": false,
       "livePicks": [
@@ -1242,7 +1242,7 @@
         "14": 46,
         "15": 67,
         "16": 87,
-        "17": 0
+        "17": 43
       },
       "historyFailed": false,
       "livePicks": [
@@ -1330,7 +1330,7 @@
         "14": 52,
         "15": 97,
         "16": 76,
-        "17": 0
+        "17": 41
       },
       "historyFailed": false,
       "livePicks": [
@@ -1418,7 +1418,7 @@
         "14": 44,
         "15": 54,
         "16": 79,
-        "17": 0
+        "17": 31
       },
       "historyFailed": false,
       "livePicks": [
@@ -1506,7 +1506,7 @@
         "14": 61,
         "15": 72,
         "16": 68,
-        "17": 0
+        "17": 56
       },
       "historyFailed": false,
       "livePicks": [
@@ -1594,7 +1594,7 @@
         "14": 79,
         "15": 66,
         "16": 80,
-        "17": 0
+        "17": 57
       },
       "historyFailed": false,
       "livePicks": [
@@ -1682,7 +1682,7 @@
         "14": 50,
         "15": 76,
         "16": 97,
-        "17": 0
+        "17": 48
       },
       "historyFailed": false,
       "livePicks": [
@@ -1770,7 +1770,7 @@
         "14": 68,
         "15": 80,
         "16": 89,
-        "17": 0
+        "17": 52
       },
       "historyFailed": false,
       "livePicks": [
@@ -1858,7 +1858,7 @@
         "14": 55,
         "15": 47,
         "16": 92,
-        "17": 0
+        "17": 50
       },
       "historyFailed": false,
       "livePicks": [
@@ -1946,7 +1946,7 @@
         "14": 38,
         "15": 68,
         "16": 67,
-        "17": 0
+        "17": 39
       },
       "historyFailed": false,
       "livePicks": [
@@ -2034,7 +2034,7 @@
         "14": 40,
         "15": 63,
         "16": 67,
-        "17": 0
+        "17": 58
       },
       "historyFailed": false,
       "livePicks": [
@@ -2122,7 +2122,7 @@
         "14": 45,
         "15": 80,
         "16": 97,
-        "17": 0
+        "17": 57
       },
       "historyFailed": false,
       "livePicks": [
@@ -2210,7 +2210,7 @@
         "14": 32,
         "15": 72,
         "16": 84,
-        "17": 0
+        "17": 64
       },
       "historyFailed": false,
       "livePicks": [
@@ -2298,7 +2298,7 @@
         "14": 37,
         "15": 47,
         "16": 74,
-        "17": 0
+        "17": 44
       },
       "historyFailed": false,
       "livePicks": [
@@ -2386,7 +2386,7 @@
         "14": 37,
         "15": 77,
         "16": 85,
-        "17": 0
+        "17": 51
       },
       "historyFailed": false,
       "livePicks": [
@@ -2474,7 +2474,7 @@
         "14": 73,
         "15": 63,
         "16": 103,
-        "17": 0
+        "17": 46
       },
       "historyFailed": false,
       "livePicks": [
@@ -2562,7 +2562,7 @@
         "14": 72,
         "15": 74,
         "16": 101,
-        "17": 0
+        "17": 42
       },
       "historyFailed": false,
       "livePicks": [
@@ -2650,7 +2650,7 @@
         "14": 38,
         "15": 56,
         "16": 39,
-        "17": 0
+        "17": 45
       },
       "historyFailed": false,
       "livePicks": [
@@ -2738,7 +2738,7 @@
         "14": 37,
         "15": 81,
         "16": 81,
-        "17": 0
+        "17": 56
       },
       "historyFailed": false,
       "livePicks": [
