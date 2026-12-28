@@ -2,7 +2,7 @@
   "season": "2026/27",
   "leagueId": 367147,
   "leagueName": "The English Game",
-  "dataUpdatedAt": "2026-12-27T23:01:26.317Z",
+  "dataUpdatedAt": "2026-12-28T10:32:44.349Z",
   "liveGameweek": 17,
   "nextGameweek": 18,
   "nextDeadline": "2026-12-29T18:00:00Z",
@@ -450,7 +450,7 @@
         "14": 46,
         "15": 47,
         "16": 72,
-        "17": 56
+        "17": 58
       },
       "historyFailed": false,
       "livePicks": [
@@ -1682,7 +1682,7 @@
         "14": 50,
         "15": 76,
         "16": 97,
-        "17": 57
+        "17": 66
       },
       "historyFailed": false,
       "livePicks": [
@@ -2298,7 +2298,7 @@
         "14": 37,
         "15": 47,
         "16": 74,
-        "17": 48
+        "17": 49
       },
       "historyFailed": false,
       "livePicks": [
